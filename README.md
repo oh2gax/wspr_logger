@@ -628,6 +628,30 @@ The `band` parameter accepts the WSPR bands (3, 7, 10, 14, 18, 21, 24, 28) and t
 
 ## License
 
-This project is released under the MIT License — you're free to use, copy, modify, distribute, and reuse the code, including in commercial projects, as long as the original copyright notice and the license text are included with substantial portions of the code. The full license text is in the `LICENSE` file at the repository root.
+Copyright © 2026 Otso Laakso (OH2GAX)
 
-If you build something interesting on top of it, a quick note (or a star on the repo) is appreciated but not required. 73 — Otso, OH2GAX.
+This project is licensed under the **GNU General Public License v3.0**. You are free to use, study, modify and distribute this software under the terms of the GPLv3. Any derivative work must also be distributed under the same license.
+
+See the [LICENSE](LICENSE) file for the full license text, or visit [https://www.gnu.org/licenses/gpl-3.0.html](https://www.gnu.org/licenses/gpl-3.0.html).
+
+The parts the project uses from others keep their own licenses and terms: the web pages load Leaflet (BSD 2-Clause) and Chart.js (MIT) from public CDNs; the map tiles are © OpenStreetMap contributors and © CARTO; `core/grid_country.py` is generated from Natural Earth data (public domain); and the data comes from wspr.live, the Juliusruh ionosonde (GIRO) and hamqsl.com, each under its own terms of use.
+
+Until 11 December 2026 the project was released under the MIT License. Copies obtained under it before that date remain under the MIT License; all later versions are GPLv3.
+
+### Credit and commercial use
+
+WSPR Logger is free software: you may use it — also commercially — under the terms of the GPLv3. If you build on it, for example as the base of a product, a service, a publication or a research project, a mention of the original project and its author is much appreciated, for example in the documentation, the "About" page or the credits:
+
+> Based on WSPR Logger by Otso Laakso (OH2GAX) — https://github.com/oh2gax/wspr_logger
+
+A short note to the author (a GitHub issue is fine) is also welcome — it is always nice to hear where the work is being used. For publications and research, please cite the repository and, where relevant, the papers in `doc/` (the propagation study and the WPRS paper).
+
+When you distribute the software or a work based on it, the GPLv3 itself requires, in short (the [LICENSE](LICENSE) text is what counts):
+
+- keeping the copyright notice above and the license notices intact;
+- marking your changes, with a date;
+- releasing the whole work under the GPLv3 and giving its recipients the source code — so a closed-source (proprietary) product cannot include this code.
+
+If you are interested in other licensing terms, please contact the author via GitHub.
+
+73 — Otso, OH2GAX.

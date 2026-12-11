@@ -5,6 +5,21 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [2026-12-11]
+
+### Changed
+- **License: MIT → GNU General Public License v3.0** — `LICENSE` now holds the GPLv3 text, and
+  the README's License section is rewritten as in MODE-S Wind: the copyright notice
+  (© 2026 Otso Laakso, OH2GAX), what the GPLv3 allows and requires, the third-party parts that
+  keep their own licenses (Leaflet, Chart.js, map tiles, Natural Earth, the data sources),
+  *Credit and commercial use*, and a note that copies obtained before 11 December 2026 remain
+  under the MIT License.
+- **About shows the license** — a *License* row after *Source code* in the full page's About
+  (`info.js` `aboutHtml()`) and the phone app's About sheet (`app.html`): GPLv3 with a link to
+  gnu.org, the copyright notice and what it allows and requires in one sentence.
+
+---
+
 ## [2026-11-13]
 
 ### Fixed

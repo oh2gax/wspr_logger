@@ -4,6 +4,10 @@ Short notes for users of the web page, newest first. Each version is one day of 
 (v.DDMMYYYY). The full technical history is in CHANGELOG.md. The newest heading gives the
 version shown under the page title.
 
+## v.11122026 — WSPR Logger is now under the GPLv3
+
+- **New license** — WSPR Logger is now free software under the GNU General Public License v3.0 (before: the MIT License). You may still use, study, change and share it, also commercially; a version you distribute must stay open source under the same license. *About* (on the full page and in the phone app) now shows the license too; the details are under *License* in the README.
+
 ## v.13112026 — Today's line in the Typical day
 
 - **Typical day shows today** — early in the morning, before anybody had heard the car, the Typical day chart showed the previous day's orange line. It now shows today's line, empty until the first station of the day, with a note *no stations today yet*.
